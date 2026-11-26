@@ -427,3 +427,7 @@ footer .footer-email{font-size:12px;min-height:24px;overflow-wrap:anywhere}
 footer .footer-legal{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0;max-width:540px;justify-content:center}
 footer .footer-legal a{font-size:12px;min-height:44px;color:#b9acc5;letter-spacing:0;text-transform:none}
 @media(max-width:740px){footer{align-items:flex-start;gap:16px}footer .footer-legal{width:100%;order:3;justify-content:flex-start;gap:4px 20px}footer .footer-legal a{font-size:11px}footer .footer-email{font-size:11px}}
+
+/* Reserve real image geometry before decoding, including collapsed preview windows. */
+.service-browser img,.workspace-page img{display:block;width:100%;height:auto;aspect-ratio:1663 / 946;object-fit:contain}
+.project-photo .desktop-preview img{display:block;width:100%;height:auto}
