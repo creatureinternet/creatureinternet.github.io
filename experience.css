@@ -388,7 +388,7 @@ button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 @media(prefers-reduced-motion:reduce){.project:hover .desktop-preview,.project:hover .project-phone{transform:none}.hero-content{animation:none;transform:none}}
 
 /* Self-hosted Manrope: strong geometric headings with complete Cyrillic. */
-@font-face{font-family:Manrope;src:url('assets/fonts/Manrope-Variable.ttf') format('truetype');font-style:normal;font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url('Manrope-Variable.ttf') format('truetype');font-style:normal;font-weight:200 800;font-display:swap}
 body{font-family:Manrope,Arial,Helvetica,sans-serif}
 h1,h2,h3,.brand{font-family:Manrope,Arial,Helvetica,sans-serif;font-weight:800;font-synthesis:none}
 .brand{font-weight:800;letter-spacing:-.045em}
